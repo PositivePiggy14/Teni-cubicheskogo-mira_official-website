@@ -1,0 +1,124 @@
+/* стили*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f0f8ff; 
+  padding: 20px;
+}
+
+/* Шапка-ушанка сайта */
+header {
+  text-align: center;
+  padding: 30px 20px;
+  background: linear-gradient(135deg, #2e8b57, #3cb371); 
+  color: white;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+
+header p {
+  max-width: 800px;
+  margin: 0 auto 10px;
+  font-size: 1.1rem;
+}
+
+/* Изображение обложки */
+
+img {
+  width:100%;
+}
+
+.Minecraft { 
+  display: block;
+  max-width: 50%;
+  border: 2px solid #8b4513; 
+  border-radius: 5px;
+  margin: 20px auto;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+/*этаа баззаа */
+main {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: space-between;
+}
+
+/* Навигация с главами */
+nav {
+  flex: 1;
+  min-width: 250px;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+nav ul {
+  list-style-type: none;
+}
+
+nav li {
+  margin-bottom: 12px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #2e8b57;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  display: block;
+  padding: 8px 12px;
+  border-left: 3px solid transparent;
+}
+
+
+
+/* Описание фанфика */
+article {
+  flex: 2;
+  min-width: 300px;
+}
+
+.desing{
+  max-width: 100%;
+  border: 2px #8b4513;
+  border-radius: 5px;
+  margin: 15px 0;
+  padding: 10px;
+  background-color:#8b4513;
+  width: 100%;
+  height: 100%;
+}
+
+.news {
+  margin: 2% 0;
+  padding: 10%;
+  border-left: 4px solid rgba(6, 196, 6, 0.632);
+  background-color: #f9f9f9;
+  font-size: medium;
+}
+.news h3 {
+  margin-top: 0;
+  color: #333;
+}
+
+/* Подвал с малосольными огурчиками */
+footer {
+  text-align: center;
+  margin-top: 40px;
+  padding: 20px;
+  background-color: #2e8b57;
+  color: white;
+  border-radius: 8px;
+}
